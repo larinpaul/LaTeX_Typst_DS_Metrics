@@ -40,3 +40,16 @@ kubectl get endpoints <service-name> # View the backend Pod endpoints of a speci
 kubectl edit service <service-name> # Edit the configuration of a specific service
 kubectl get service <service-name> -o wide # View the external access address of a Load Balancer type service
 
+# Git_Repository
+git init # Initialize a new Git repository
+git clone <repository-url> # Clone a remote repository to your local machine
+git status # Show the current status of the working directory and staging area
+git add <file-name> / git add # Add specific files or all changes to the staging area
+git commit -m "commit message" # Commit staged changes to the local repository with a message
+git push origin <branch-name> # Push local branch code to the specified branch of the remote repository
+git pull origin <branch-name> # Pull the latest code from the remote repository and merge it into the local branch
+git log # Show the commit history
+git checkout -b <branch-name> / git switch -c <brabch-name> # Create a new branch and switch to it immediately
+
+
+
