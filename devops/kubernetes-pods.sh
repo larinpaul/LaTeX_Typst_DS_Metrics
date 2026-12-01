@@ -68,4 +68,17 @@ git merge --f-only <branch-name> # Perform a merge only if a fast-forward merge 
 git log --merges # View the commit history that includes merge commits
 git cherry-pick <commit-hash> # Apply a specific commit to the current branch
 
+# Git_Commit
+git commit -m "commit message" # Commit staged changes to the local repository with a short message
+git commit --amend # Amend the previous commit's content or message
+git diff --cached # Show the difference between the staging area and the last commit
+git commit -a -m "commit message" # Skip the staging area and commit changes to all tracked files directly
+git commit --allow-empty -m "empty commit" # Create an empty commit with no actual code changes
+git commit -S -m "signed commit" # Sign the commit using GPG to ensure authenticity
+git log # View the commit history of the current branch
+git reset --soft HEAD^ # Undo the last commit but keep the changes in the staging area
+
+
+
+
 
