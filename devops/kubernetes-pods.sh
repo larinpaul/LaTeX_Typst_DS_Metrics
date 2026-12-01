@@ -20,3 +20,13 @@ kubectl config view --minify | grep namespace: # View the namespace currently in
 kubectl apply -f <resource-file.yaml> -n <namespace-name> # Create resources (e.g., Pods, Services) in a specific name-space
 kubectl config set-context --current --namespace=<namespace-name> # Operate on resources within a specific namespace
 
+# Kubernetes_Deployment
+kubectl get deployments # List all deployments in the current namespace
+kubectl describe deployment <deployment-name> # Get detailed information about a specific deployment, including status, replica count, and Pod template
+kubectl apply -f deployment.yaml # Create a new deployment using a YAML file
+kubectl delete deployment <deployment-name> # Delete a specific deployment
+kubectl get deployment <deployment-name> -o yaml # Export the complete YAML configuration of a specific deployment
+kubectl set image deployment/,deployment-name> --replicas=<desired-replica-count> # Scale the number of replicas for a specific deployment to expand or reduce its size
+kubectl rollout undo deployment/<deployment-name> # Roll back a deployment to its previous version
+kubectl rollout history deployment/<deployment-name> # View the revision history of a specific deployment
+
