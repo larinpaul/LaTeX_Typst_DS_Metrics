@@ -59,5 +59,13 @@ git branch -D <branch-name> # Force delete a local branch even if it hasn't been
 git branch -r # List all remote branches
 git branch -a # List all local and remote branches
 
+# Git_Merge
+git merge <branch-name. # Merge the changes from the specified branch into the current branch
+git status # Check conflicting files during a merge conflict using this command
+git add <file-name> # After resolving conflicts, mark the file as resolved and stage it
+git merge --abort # Cancel the merge and revert to the pre-merge state if conflicts occur
+git merge --f-only <branch-name> # Perform a merge only if a fast-forward merge is possible
+git log --merges # View the commit history that includes merge commits
+git cherry-pick <commit-hash> # Apply a specific commit to the current branch
 
 
