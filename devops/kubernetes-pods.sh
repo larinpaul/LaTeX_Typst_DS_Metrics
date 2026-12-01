@@ -51,5 +51,13 @@ git pull origin <branch-name> # Pull the latest code from the remote repository 
 git log # Show the commit history
 git checkout -b <branch-name> / git switch -c <brabch-name> # Create a new branch and switch to it immediately
 
+# Git_Repository_Branch
+git branch # List all local branches, marking the current branch with *
+git branch <branch-name> # Create a new branch without switching to it
+git branch -d <branch-name> # Delete a local branch
+git branch -D <branch-name> # Force delete a local branch even if it hasn't been merged
+git branch -r # List all remote branches
+git branch -a # List all local and remote branches
+
 
 
