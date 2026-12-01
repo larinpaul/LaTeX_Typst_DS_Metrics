@@ -1,0 +1,22 @@
+# Kubernetes_Pods
+kubectl get pods # List all Pods in the current namespace
+kubectl describe pod <pod-name> # Get detailed information about a specific Pod, including events and status
+kubectl logs <pod-name> # View the log output of a specific Pod
+kubectl exec -it <pod-name> -- /bin/bash # Execute interactive commands inside a container within a Pod
+kubectl apply -f pod.yaml # Create a new Pod using a YAML file or directly via command
+kubectl delete pod <pod-name> # Delete a specific Pod
+kubectl run <pod-name> --image=<image-name> # Create a specific Pod
+kubectl get pod <pod-name> -o yaml # Export the complete YAML configuration of a specific Pod
+kubectl top pod <pod-name> # Monitor the CPU and memory usage of a Pod
+
+#  Kubernetes_Namespaces
+kubectl get namespaces # List all namespaces in the cluster
+kubectl describe namespace <namespace-name> # Get detailed information about a specific namespace, including status and resource quotas.
+kubectl create namespace <namespace-name> # Create a new namespace
+kubectl delete namespace <namespace-name> # Delete a specific namespace and all its resources
+kubectl get namespace <namespace-name> -o yaml # Export the complete YAML configuration of a specific namespace
+kubectl config set-context --current --namespace=<namespace-name> # Set the default namespace for the current context
+kubectl config view --minify | grep namespace: # View the namespace currently in use in the current context
+kubectl apply -f <resource-file.yaml> -n <namespace-name> # Create resources (e.g., Pods, Services) in a specific name-space
+kubectl config set-context --current --namespace=<namespace-name> # Operate on resources within a specific namespace
+
