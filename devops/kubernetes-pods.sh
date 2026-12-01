@@ -30,3 +30,13 @@ kubectl set image deployment/,deployment-name> --replicas=<desired-replica-count
 kubectl rollout undo deployment/<deployment-name> # Roll back a deployment to its previous version
 kubectl rollout history deployment/<deployment-name> # View the revision history of a specific deployment
 
+# Kubernetes_Services
+kubectl get services # List all services in the current namespace
+kubectl describe service <service-name> # Get detailed information about a specific service, including type, cluster IP, and ports
+kubectl apply -f service.yaml # Create a new service using a YAML file
+kubectl delete service <service-name> # Delete a specific service
+kubectl get service <service-name> -o yaml # Export the complete YAML configuration of a specific service
+kubectl get endpoints <service-name> # View the backend Pod endpoints of a specific service
+kubectl edit service <service-name> # Edit the configuration of a specific service
+kubectl get service <service-name> -o wide # View the external access address of a Load Balancer type service
+
