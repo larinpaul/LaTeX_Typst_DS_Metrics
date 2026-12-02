@@ -98,4 +98,17 @@ Projets to watch: upstream-project-name # Trigger a build after other projects h
 Upstream Project: parent-project-name # Trigger a build based on upstream or downstream project dependencies
 Downstream Project: child-project-name
 
+# Jenkins_Plugins
+Repository URL: https://*** # Integrate Git source code management
+Branch Specifier; */main
+pipeline { agent any stags { stage('Build'){ steps { echo 'Building...'}}}} # Use Pipeline to define CI/CD processes
+docker.image ('maven:3.8.1-jdk-11').inside { # Integrate Docker containerization support
+  sh 'mvn clean package'
+}
+Enable "Github hook trigger for GITScm polling" # Integrate GitHub Webhook to trigger builds
+podTemplate { containers { # Integrate Kubernetes for dynamic node management
+  container(name: 'maven', image: 'maven:3.8.1-jdk-11')
+    { sh 'mvn clean package' }
+  }
+}
 
