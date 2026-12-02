@@ -78,6 +78,17 @@ git commit -S -m "signed commit" # Sign the commit using GPG to ensure authentic
 git log # View the commit history of the current branch
 git reset --soft HEAD^ # Undo the last commit but keep the changes in the staging area
 
+# Jenkins_Pipeline
+pipeline {} # Define the starting point of a Pipeline
+agent {} # Specify where the Pipeline or stage will run
+stage('StageName'){} # Define a stage in the Pipeline
+steps {} # Define a specific steps to execute within a stage
+sh 'command' # Execute a Shell command on Linux or Mac systems
+bat 'command' # Execute a batch command on Windows systems
+echo 'message' # Print a message to the console log
+input 'message' # Wait for user input to continue the Pipeline execution
+parallel {} # Execute multiple stages in parallel
+
 
 
 
