@@ -89,7 +89,13 @@ echo 'message' # Print a message to the console log
 input 'message' # Wait for user input to continue the Pipeline execution
 parallel {} # Execute multiple stages in parallel
 
-
-
+# Jenkins_Triggers
+schedule: MINUTE HOUR DOM MONTH DOW # Schedule builds to run at specific intervals
+Plugin: Generic Webhook Trigger Plugin # Trigger a build using a generic webhook (e.g, from GitLab, Bitbucket, etc.)
+Token: webhook-token
+Authentication Token: my-build-token # Trigger a build remotely using an API token
+Projets to watch: upstream-project-name # Trigger a build after other projects have been built
+Upstream Project: parent-project-name # Trigger a build based on upstream or downstream project dependencies
+Downstream Project: child-project-name
 
 
