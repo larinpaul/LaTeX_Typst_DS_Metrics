@@ -112,3 +112,15 @@ podTemplate { containers { # Integrate Kubernetes for dynamic node management
   }
 }
 
+# Jenkins_Job
+Jenkins URL: http://*** # Create a new job in Jenkins
+Job Name: my-new-job
+Type: Freestyle project or Pipeline
+Original Job: existing-job # Clone an existing job to create a new one
+Cloned Job: cloned-job
+Action: Click "Delete Job" in the job''s configuration page # Delete a job from Jenkins
+
+
+
+
+
