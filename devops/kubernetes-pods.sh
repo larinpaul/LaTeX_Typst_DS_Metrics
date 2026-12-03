@@ -144,9 +144,15 @@ docker history [OPTIONS] IMAGE # Show the history of an image, i.e., the layers 
 docker save [OPTIONS] IMAGE [IMAGE...] > filename.tar # Save one or more images into a tar file
 docker load [OPTIONS] < filename.tar # Load one or more images from a tar file into the local system
 
-
-
-
+# Docker_Data_Persistence # Docker persistence is the ability to keep application data safe and intact even after a container is stopped, updated, or deleted.
+docker volumne create [OPTIONS] VOLUME_NAME # Create a new data volume
+docker volume ls # List all created data volumes
+docker volume inspect VOLUME_NAME # Display detailed information about one or more volumes, including paths and mount points
+docker volume rm VOLUME_NAME # Remove one or more unused volumes
+docker run -v HOST_PATH:CONTAINER_PATH IMAGE # Mount a volume or host directory into a container when running it to achieve data persistence
+docker cp CONTAINER:CONTAINER_PATH HOST_PATH # Copy files or directories between a container and the host
+docker commit CONTAINER NEW_IMAGE_NAME # Save the current state of a container as a new image
+docker export CONTAINER > FILE.tar # Export a container's filesystem as a tar file
 
 
 
