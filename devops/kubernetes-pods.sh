@@ -131,6 +131,19 @@ docker run --network NETWORK_NAME IMAGE # Specify the network to which a contain
 docker network prune # Clean up unused Docker networks to free up resources
 docker port CONTAINER [CONTAINER_PORT] # View the port mapping of a container, showing the mapping between container ports and host ports
 
+# Docker_Image_Management
+docker images [OPTIONS] # List all Docker images available locally on your system
+docker build [OPTION] PATH|URL| - # Build a new image from a Dockerfile #
+docker build -t my-image-name .
+docker pull [OPTIONS] NAME[:TAG|@DIGEST] # Pull an image from a remote registry (e.g., Docker Hub) to your local machine
+docker push [OPTIONS] NAME[:TAG] # Push a local image to a remote registry (e.g.,Docker Hub or a private registry)
+docker rmi [OPTIONS] IMAGE [IMAGE...] # Remove one or more local Docker images
+docker tag SOURCE_IMAGE[:TAG] TARGET_IMAGE[:TAG] # Create a new tag for a local image without creating a new image
+docker inspect [OPTIONS] IMAGE [IMAGE...] # Display detailed information about one or more images, including configuration and metadata
+docker history [OPTIONS] IMAGE # Show the history of an image, i.e., the layers used to create it
+docker save [OPTIONS] IMAGE [IMAGE...] > filename.tar # Save one or more images into a tar file
+docker load [OPTIONS] < filename.tar # Load one or more images from a tar file into the local system
+
 
 
 
