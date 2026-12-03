@@ -154,5 +154,16 @@ docker cp CONTAINER:CONTAINER_PATH HOST_PATH # Copy files or directories between
 docker commit CONTAINER NEW_IMAGE_NAME # Save the current state of a container as a new image
 docker export CONTAINER > FILE.tar # Export a container's filesystem as a tar file
 
-
-
+# Docker_Container_Operations
+docker run [OPTIONS] IMAGE [COMMAND][ARG...] # Create and start a new container
+docker ps [OPTIONS] # List all running containers
+docker start [OPTIONS] CONTAINER [CONTAINER...] # Start one or more stopped containers
+docker stop [OPTIONS] CONTAINER[CONTAINER...] # Stop one or more running containers
+docker restart [OPTIONS] CONTAINER [CONTAINER...] # Start one or more running containers
+docker pause CONTAINER [CONTAINER...] # Pause all processes within one or more containers
+docker unpause CONTAINER [CONTAINER...] # Resume all processes within one or more paused containers
+docker kill [OPTIONS] CONTAINER [CONTAINER...] # Forcefully stop one or ore running containers
+docker rm [OPTIONS] CONTAINER [CONTRAINER...] # Remove one or more containers
+docker exec [OPTIONS] CONTAINER COMMAND [ARG..] # Execute a command inside a running container
+docker logs [OPTIONS] CONTAINER # View the log output of a container
+docker inspect [OPTIONS] CONTAINER [CONTAINER...] # Display detailed information about one or more containers, including configuration, network, and status
