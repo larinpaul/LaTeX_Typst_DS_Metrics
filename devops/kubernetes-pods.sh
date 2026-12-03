@@ -120,6 +120,18 @@ Original Job: existing-job # Clone an existing job to create a new one
 Cloned Job: cloned-job
 Action: Click "Delete Job" in the job''s configuration page # Delete a job from Jenkins
 
+# Docker_Networking
+docker network create [OPTIONS] NETWORK_NAME # Create a new Docker network
+docker network ls # List all Docker networks
+docker network inspect NETWOR_NAME # Display detailed information about one or more networks, including subnets, gateways, and connected containers
+docker network rm NETWORK_NAME # Remove one or more unused Docker networks
+docker network connect NETWORK_NAME CONTAINER # Connect a running container to a specified network
+docker network disconnect NETWORK_NAME CONTAINER # Disconnect a container from a specified network
+docker run --network NETWORK_NAME IMAGE # Specify the network to which a container should connect when starting it
+docker network prune # Clean up unused Docker networks to free up resources
+docker port CONTAINER [CONTAINER_PORT] # View the port mapping of a container, showing the mapping between container ports and host ports
+
+
 
 
 
